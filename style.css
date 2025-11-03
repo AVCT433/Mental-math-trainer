@@ -1,0 +1,51 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+}
+
+#problem-container {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+#answer-container input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 70%;
+    margin-right: 0.5rem;
+}
+
+#answer-container button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#result-container {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+#next-btn {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    display: none; /* Initially hidden */
+}
